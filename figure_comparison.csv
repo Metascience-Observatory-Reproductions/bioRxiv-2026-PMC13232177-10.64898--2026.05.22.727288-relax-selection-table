@@ -1,0 +1,7 @@
+panel,group,table_values,reproduced_values,reproduced_with_dot,other_values,other_with_dot,measured_dot_clusters,clusters_without_table_value,control_k_x_1.03_or_div_1.03_with_dot,tolerance
+Fig. 4,mt,17,13,13,4,4,17,0,5 of 34,+-1.5 px (about +-0.5% of k)
+Fig. 4,N-mt OXPHOS,60,53,53,7,7,43,0,82 of 120,+-1.5 px (about +-0.5% of k)
+Fig. 4,N-gly,10,10,10,0,0,7,0,11 of 20,+-1.5 px (about +-0.5% of k)
+Fig. 4,N-cc,6,6,6,0,0,3,0,3 of 12,+-1.5 px (about +-0.5% of k)
+Fig. 4,N-cr,17,17,17,0,0,7,0,21 of 34,+-1.5 px (about +-0.5% of k)
+Fig. 4,N-rand,20,0,0,20,20,7,0,35 of 40,+-1.5 px (about +-0.5% of k)
