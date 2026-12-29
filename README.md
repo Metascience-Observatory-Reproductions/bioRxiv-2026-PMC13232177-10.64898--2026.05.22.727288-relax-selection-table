@@ -331,6 +331,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and diff for every cell of Table S2 |
 | `checks.py` | consistency checks that need no generator |
 | `make_overlays.py` | measures Figure 4's dots and compares them with Table S2; writes the files below |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_points.csv`, `figure_comparison.csv` | measured dot centres; counts per gene group |
 | `overlays/figure_4_replot.png` | replot of Table S2's k\* with the measured dot positions |
 | `readme_tables.py` | prints this README's comparison and blocks-by-seed tables from `compare.csv` |
@@ -344,7 +345,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs sources/10.64898--2026.05.22.727288.pdf (article PDF)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
